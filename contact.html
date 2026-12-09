@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+<link rel="stylesheet" href="css/style.css">
+<body>
+    <header>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="aboutme.html">À propos de moi</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+
+    <main>
+        <h2>Contactez-moi !</h2><br><br>
+
+    <form action="">
+        <label for="nom">Nom</label><br>
+        <input type="text" name="nom" id="nom" > <br><br>
+
+        <label for="prenom">Prénom</label><br>
+        <input type="text" name="prenom" id="prenom"> <br><br>
+
+        <label for="email">Email</label><br>
+        <input type="text" name="email" id="email"><br><br>
+
+        <label for="telephone">Téléphone</label><br>
+        <input type="text" name="telephone" id="telephone"><br><br>
+
+        <label for="annee">Année</label><br>
+        <input type="number" id="annee" name="annee" min="1900" max="2026"><br><br>
+
+        <label for="sujet">Sujet</label><br>
+        <select id="sujet" name="sujet">
+        <option value="">Choisir…</option>
+        <option value="stage">Proposition de stage</option>
+        </select><br><br>
+
+
+        <input type="checkbox" id="ok" name="ok">
+        <label for="ok">J'accepte d'être recontacté</label><br>
+        
+        <input type="radio" id="mail" name="canal"value="mail">
+        <label for="mail">Par email</label>
+        <input type="radio" id="tel" name="canal" value="tel">
+        <label for="tel">Par téléphone</label><br><br>
+
+        <label for="message">Message</label><br>
+        <textarea name="message" id="message"></textarea><br>
+
+        <button type="submit">Envoyer</button><br><br>
+    </form>
+
+        <h2>Retrouvez moi ici</h2>
+
+        <a href="https://github.com/mariemarongin"
+        target="_blank">
+            GitHub
+        </a><br>
+        
+        <a href="https://www.linkedin.com/in/marie-marongin-viola-590934268?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+        target="_blank">
+            LinkedIn
+        </a>
+
+
+    </main>
+    
+</body>
+</html>
