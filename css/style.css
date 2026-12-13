@@ -12,18 +12,60 @@ nav ul {
     
 }
 
+main {
+    padding: 30px;
+    flex: 1;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    
+}
+
 body {
+    display: flex;
+    flex-direction: column;
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: #364024;
     background-color: #efd4dd;
 }
 
+
+
 h1 {
-    color: #6a823e;
+    text-align: center;
     font-size: 100px;
+    margin: 60px 0 20px;
+    text-align: left;
+    color: #6a823e;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-style: italic;
+    margin-bottom: 20px;
+}
+
+
+
+.accueil h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+
+.texte {
+    width: 45%;
+    border: 2px solid #CB8D95;
+    border-radius: 30px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.accueil main img {
     
+    width: 40%;
+    border-radius: 30px;
+    height: auto;
+
 }
 
 .projet {
