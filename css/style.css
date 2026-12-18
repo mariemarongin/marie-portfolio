@@ -5,6 +5,11 @@
     padding: 0;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 nav ul {
     display: flex;
     justify-content: center;
@@ -44,6 +49,12 @@ h1 {
     margin-bottom: 20px;
 }
 
+.presentation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
 
 
 .accueil h3 {
@@ -72,18 +83,21 @@ h1 {
     border: 2px solid #CB8D95;
     border-radius: 30px;
     padding: 20px;
-    margin-bottom: 20px;
     display: flex;
-    flex-wrap: wrap;
     flex-direction: column;
-    align-items: stretch;
-    flex: 1;
     gap: 20px;
 }
 
 .projets h3 {
     color: rgb(164, 5, 95);
 }
+
+.projets {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
 
 
 li {
@@ -117,5 +131,4 @@ nav a {
 h1 {
     text-align: center;
 }
-
 
