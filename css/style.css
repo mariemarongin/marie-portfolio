@@ -1,7 +1,6 @@
 
 :root {
     color-scheme: light;
-    --bs-primary-base: #6a823e;
 }
 
 * {
@@ -10,10 +9,6 @@
     padding: 0;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
-}
 
 nav ul {
     display: flex;
@@ -206,7 +201,14 @@ nav a:hover {
     gap: 5px;
 }
 
-.champ input,
+.champ input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #CB8D95;
+    border-radius: 7px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
 .champ textarea {
     width: 100%;
     padding: 10px;
@@ -234,14 +236,14 @@ nav a:hover {
     margin-top: 30px;
 }
 
-.liens-reseaux {
+.liens {
     display: flex;
     justify-content: center;
     gap: 15px;
     margin-top: 15px;
 }
 
-.liens-reseaux a {
+.liens a {
     background-color: #6a823e;
     color: #FFFFFF;
     padding: 8px 15px;
@@ -249,7 +251,7 @@ nav a:hover {
     text-decoration: none;
 }
 
-.liens-reseaux a:hover {
+.liens a:hover {
     background-color: #364024;
     cursor: pointer;
 }
@@ -282,7 +284,7 @@ nav a:hover {
         grid-template-columns: 1fr;
     }
 
-    .apropos {
+    .aboutme {
         grid-template-columns: 1fr;
     }
 
