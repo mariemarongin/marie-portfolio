@@ -18,7 +18,7 @@ img {
 nav ul {
     display: flex;
     justify-content: center;
-    gap: 300px;
+    gap: 60px;
     
 }
 
@@ -30,7 +30,8 @@ main {
 footer {
     text-align: center;
     padding: 20px;
-    
+    background-color: #6a823e;
+    color: #FFFFFF;
 }
 
 body {
@@ -39,6 +40,7 @@ body {
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: #364024;
     background-color: #efd4dd;
+    min-height: 100vh;
 }
 
 
@@ -47,18 +49,29 @@ h1 {
     text-align: center;
     font-size: 100px;
     margin: 60px 0 20px;
-    text-align: left;
     color: #6a823e;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-style: italic;
-    margin-bottom: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 50px;
+    color: #6a823e;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #6a823e;
 }
 
 .presentation {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 20px;
+    justify-content: center;
+    gap: 40px;
 }
 
 
@@ -70,14 +83,16 @@ h1 {
 
 .texte {
     width: 45%;
+    background-color: #FFFFFF;
     border: 2px solid #CB8D95;
     border-radius: 30px;
     padding: 20px;
     margin-bottom: 20px;
 }
 
-.accueil main img {
-    
+
+img {
+    border: 2px solid #CB8D95;
     width: 40%;
     border-radius: 30px;
     height: auto;
@@ -85,6 +100,7 @@ h1 {
 }
 
 .projet {
+    background-color: #FFFFFF;
     border: 2px solid #CB8D95;
     border-radius: 30px;
     padding: 20px;
@@ -93,9 +109,22 @@ h1 {
     gap: 20px;
 }
 
-.projets h3 {
-    color: rgb(164, 5, 95);
+
+
+.projet a {
+    background-color: #6a823e;
+    color: #FFFFFF;
+    padding: 8px 15px;
+    border-radius: 7px;
+    text-decoration: none;
+    align-self: flex-start;
 }
+
+.projet a:hover {
+    background-color: #364024;
+    cursor: pointer;
+}
+
 
 .projets {
     display: grid;
@@ -103,15 +132,36 @@ h1 {
     gap: 20px;
 }
 
+.aboutme {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.carte {
+    background-color: #FFFFFF;
+    border: 2px solid #CB8D95;
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
 
 
-li {
+.carte ul {
+    padding-left: 20px;
+}
+
+
+
+nav li {
     display: inline-block;
     margin-right: 20px;
 }
 
 button {
-    background-color: rgb(231, 83, 160);
+    background-color: #6a823e;
     color: #FFFFFF;
     padding: 5px 10px;
     border-radius: 7px;
@@ -119,13 +169,14 @@ button {
 }
 
 button:hover {
-    background-color: rgb(99, 40, 110);
+    background-color: #364024;
     cursor: pointer;
 }
 
 header {
     background-color: #6a823e;
-    color: aliceblue;
+    color: #FFFFFF;
+    padding: 5px;
 }
 
 nav a {
@@ -133,8 +184,74 @@ nav a {
     text-decoration: none;
 }
 
-h1 {
+nav a:hover {
+    color: #efd4dd;
+}
+
+.formulaire {
+    background-color: #FFFFFF;
+    border: 2px solid #CB8D95;
+    border-radius: 30px;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.champ {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.champ input,
+.champ textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #CB8D95;
+    border-radius: 7px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.champ textarea {
+    height: 160px;
+}
+
+.options {
+    display: flex;
+    gap: 20px;
+}
+
+.formulaire button {
+    align-self: center;
+    padding: 8px 25px;
+}
+
+.reseaux {
     text-align: center;
+    margin-top: 30px;
+}
+
+.liens-reseaux {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.liens-reseaux a {
+    background-color: #6a823e;
+    color: #FFFFFF;
+    padding: 8px 15px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.liens-reseaux a:hover {
+    background-color: #364024;
+    cursor: pointer;
 }
 
 @media (max-width: 768px) {
@@ -157,11 +274,15 @@ h1 {
         width: 100%;
     }
     
-    .accueil img {
+    img {
         width: 100%;
     }
 
     .projets {
+        grid-template-columns: 1fr;
+    }
+
+    .apropos {
         grid-template-columns: 1fr;
     }
 

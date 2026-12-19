@@ -28,62 +28,67 @@
     
 
     <main>
-        <h2>Contactez-moi !</h2><br><br>
+        <h2>Contactez-moi !</h2>
 
-    <form action="">
-        <label for="nom">Nom</label><br>
-        <input type="text" name="nom" id="nom" > <br><br>
+        <form action="" class="formulaire">
+            <div class="champ">
+                <label for="nom">Nom</label>
+                <input type="text" name="nom" id="nom">
+            </div>
 
-        <label for="prenom">Prénom</label><br>
-        <input type="text" name="prenom" id="prenom"> <br><br>
+            <div class="champ">
+                <label for="prenom">Prénom</label>
+                <input type="text" name="prenom" id="prenom">
+            </div>
 
-        <label for="email">Email</label><br>
-        <input type="text" name="email" id="email"><br><br>
+            <div class="champ">
+                <label for="email">Email</label>
+                <input type="text" name="email" id="email">
+            </div>
 
-        <label for="telephone">Téléphone</label><br>
-        <input type="text" name="telephone" id="telephone"><br><br>
+            <div class="champ">
+                <label for="telephone">Téléphone</label>
+                <input type="text" name="telephone" id="telephone">
+            </div>
 
-        <label for="annee">Année</label><br>
-        <input type="number" id="annee" name="annee" min="1900" max="2026"><br><br>
+            <div>
+                <input type="checkbox" id="ok" name="ok">
+                <label for="ok">J'accepte d'être recontacté</label>
+            </div>
 
-        <label for="sujet">Sujet</label><br>
-        <select id="sujet" name="sujet">
-        <option value="">Choisir…</option>
-        <option value="stage">Proposition de stage</option>
-        </select><br><br>
+            <div class="options">
+                <div>
+                    <input type="radio" id="mail" name="canal" value="mail">
+                    <label for="mail">Par email</label>
+                </div>
+                <div>
+                    <input type="radio" id="tel" name="canal" value="tel">
+                    <label for="tel">Par téléphone</label>
+                </div>
+            </div>
 
+            <div class="champ">
+                <label for="message">Message</label>
+                <textarea name="message" id="message"></textarea>
+            </div>
 
-        <input type="checkbox" id="ok" name="ok">
-        <label for="ok">J'accepte d'être recontacté</label><br>
-        
-        <input type="radio" id="mail" name="canal"value="mail">
-        <label for="mail">Par email</label>
-        <input type="radio" id="tel" name="canal" value="tel">
-        <label for="tel">Par téléphone</label><br><br>
+            <button type="submit">Envoyer</button>
+        </form>
 
-        <label for="message">Message</label><br>
-        <textarea name="message" id="message"></textarea><br>
+        <section class="reseaux">
+            <h3>Retrouvez-moi ici</h3>
 
-        <button type="submit">Envoyer</button><br><br>
-    </form>
-
-        <h2>Retrouvez moi ici</h2>
-
-        <a href="https://github.com/mariemarongin"
-        target="_blank">
-            GitHub
-        </a><br>
-        
-        <a href="https://www.linkedin.com/in/marie-marongin-viola-590934268?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
-        target="_blank">
-            LinkedIn
-        </a>
+            <div class="liens-reseaux">
+                <a href="https://github.com/mariemarongin" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/marie-marongin-viola-590934268?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank">LinkedIn</a>
+            </div>
+        </section>
 
 
     </main>
 
     <footer>
-        <p>Portofolio - 2026</p>
+        <p>Portfolio - 2026</p>
     </footer>
     
 
