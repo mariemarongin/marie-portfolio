@@ -1,4 +1,9 @@
 
+:root {
+    color-scheme: light;
+    --bs-primary-base: #6a823e;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
